@@ -166,7 +166,7 @@ pages/index.js
 hooks/useModExp.js
 styles/global.css
 ```
-### **Step 4: Create Next.js Backend(API)**
+### **Step 5: Create Next.js Backend(API)**
 Server API endpoint executes native C using Node.js:
 ```
 pages/api/useModExpApi.js
@@ -188,7 +188,7 @@ Backend performs:
 | ---------- | --------------------------- | ------- |
 | Node.js    | JavaScript runtime          | >= 20.x |
 | Emscripten | C → WASM compiler toolchain | Latest  |
-| gcc        | Native C compiler           | Latest  |
+| GCC        | Native C compiler           | Latest  |
 
 ### 🔧 Install Emscripten
 
@@ -263,7 +263,6 @@ DiffieHellmanExApp/
 
 ![HOME](./public/screenshots/HOME_.png)
 
-
 ---
 
 ## 📜 License
@@ -271,6 +270,4 @@ DiffieHellmanExApp/
 This project is licensed under the MIT License.  
 See the [LICENSE](./LICENSE) file for details.
 
-
 ---
-
